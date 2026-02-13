@@ -2,6 +2,8 @@
 
 简体中文 | [English](README.en.md)
 
+Cloud Mind：把世界级云基建，折叠进你的AI对话框。
+
 这是一个面向 **字节跳动火山引擎（Volcengine）** 的 Claude skills 仓库，
 用于在 Claude/Codex 等 Agent 环境中快速调用火山方舟（ARK）等云能力。
 
